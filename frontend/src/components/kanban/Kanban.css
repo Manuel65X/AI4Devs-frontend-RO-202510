@@ -1,0 +1,42 @@
+
+.kanban-board-container {
+    min-height: calc(100vh - 100px);
+    padding-bottom: 2rem;
+}
+
+.candidate-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: grab;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+}
+
+.candidate-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)!important;
+}
+
+.candidate-card.is-dragging {
+    opacity: 0.9;
+    transform: scale(1.05);
+    box-shadow: 0 1rem 3rem rgba(0,0,0,.2)!important;
+    cursor: grabbing;
+    z-index: 1000;
+}
+
+.column-header {
+    background: linear-gradient(45deg, #4e73df, #224abe);
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+}
+
+.bg-light-blue {
+    background-color: #e3eaff !important;
+}
+
+/* Glassmorphism for the page header maybe? */
+.page-header {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+}
